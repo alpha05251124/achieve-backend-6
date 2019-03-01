@@ -33,3 +33,4 @@
 2019-02-23 17:30:02 +0000 - improve function
 2019-02-23 16:23:56 +0000 - refactor module
 2019-02-28 17:53:01 +0000 - refactor module
+2019-03-01 09:03:25 +0000 - update docs
